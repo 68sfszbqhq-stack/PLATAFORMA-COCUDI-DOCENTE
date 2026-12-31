@@ -1,21 +1,9 @@
 {
   "meta": {
-    "generated": "2026-12-30T23:25:26.137738+00:00",
-    "total": 189
+    "generated": "2026-12-31T05:39:06.634921+00:00",
+    "total": 185
   },
   "items": [
-    {
-      "id": "eb6873cae2a56b",
-      "title": "Cómo descansar de verdad durante las fiestas sin sentir que estás perdiendo el tiempo",
-      "url": "https://spanish.entrepreneur.com/emprendedores/como-descansar-de-verdad-durante-las-fiestas-sin-sentir-que-estas-perdiendo-el-tiempo",
-      "source": "Entrepreneur ES",
-      "category": "startup",
-      "summary": "Descansar puede sentirse como desperdiciar nuestro potencial, sobre todo cuando estamos acostumbrados a aprovechar cada minuto al máximo. Aquí tienes algunas formas de relajarte sin sentir que estás dejando de hacer algo…",
-      "image": null,
-      "published": "2026-12-30T23:25:24.667008+00:00",
-      "score": null,
-      "tags": []
-    },
     {
       "id": "62eef03cf26fd9",
       "title": "La IA está cambiando tus decisiones de compra y estas son otras 4 tendencias del comercio minorista para 2027",
@@ -24,7 +12,7 @@
       "category": "startup",
       "summary": "En 2027, la inteligencia artificial transformará la manera en que compiten los comercios independientes, las expectativas de los consumidores seguirán cambiando y las presiones económicas harán más difícil la planeación.…",
       "image": null,
-      "published": "2026-12-30T23:25:24.666552+00:00",
+      "published": "2026-12-31T05:39:05.128603+00:00",
       "score": null,
       "tags": []
     },
@@ -36,7 +24,7 @@
       "category": "startup",
       "summary": "El Año Nuevo suele ser un momento de entusiasmo y optimismo profesional. Pero para algunos, es simplemente volver a subirse a la rueda del hámster, lo que puede convertirlo en la época más difícil del año. The post No to…",
       "image": null,
-      "published": "2026-12-30T23:25:24.666038+00:00",
+      "published": "2026-12-31T05:39:05.128403+00:00",
       "score": null,
       "tags": []
     },
@@ -48,7 +36,7 @@
       "category": "startup",
       "summary": "Descubre cómo abordar cinco fuentes habituales de estrés después de las fiestas y ayudar a tu equipo a comenzar el año con el pie derecho. The post 5 factores de estrés que tu equipo arrastra de las fiestas decembrinas a…",
       "image": null,
-      "published": "2026-12-30T23:25:24.665577+00:00",
+      "published": "2026-12-31T05:39:05.128205+00:00",
       "score": null,
       "tags": []
     },
@@ -60,7 +48,7 @@
       "category": "startup",
       "summary": "\"Artificial\", la película de Luca Guadagnino sobre la salida y regreso de Sam Altman a OpenAI, reabre un episodio que dejó más que drama corporativo… The post El drama de la salida de Sam Altman de OpenAI llegará al cine…",
       "image": null,
-      "published": "2026-12-30T23:25:24.665053+00:00",
+      "published": "2026-12-31T05:39:05.128001+00:00",
       "score": null,
       "tags": []
     },
@@ -72,19 +60,7 @@
       "category": "startup",
       "summary": "¿Quieres construir un negocio exitoso, entrenar para correr un maratón o escribir un libro? Todo lleva tiempo. Aquí te cuento cómo hacer que el camino también valga la pena. The post Los primeros días en el gimnasio me e…",
       "image": null,
-      "published": "2026-12-30T23:25:24.663593+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "26066a302d2aed",
-      "title": "Esta mentalidad incómoda es el mayor “hack” de crecimiento para los emprendedores",
-      "url": "https://spanish.entrepreneur.com/emprendedores/esta-mentalidad-incomoda-es-el-mayor-hack-de-crecimiento-para-los-emprendedores",
-      "source": "Entrepreneur ES",
-      "category": "startup",
-      "summary": "En un entorno en que la inteligencia artificial promete eficiencia y los mercados exigen resultados inmediatos, el miedo al fracaso se intensifica. Pero la mentalidad que necesitas para crecer sigue siendo la misma: acep…",
-      "image": null,
-      "published": "2026-12-30T23:25:24.663092+00:00",
+      "published": "2026-12-31T05:39:05.127790+00:00",
       "score": null,
       "tags": []
     },
@@ -96,7 +72,7 @@
       "category": "startup",
       "summary": "A veces, por más organizado que seas, surgen imprevistos y terminas con demasiadas cosas por hacer. Esto es lo que puedes hacer para manejar la situación. The post Eliminé las tareas innecesarias de mi agenda. Entonces, …",
       "image": null,
-      "published": "2026-12-30T23:25:24.662586+00:00",
+      "published": "2026-12-31T05:39:05.126847+00:00",
       "score": null,
       "tags": []
     },
@@ -108,7 +84,7 @@
       "category": "startup",
       "summary": "Las tiendas físicas no están muriendo, están evolucionando. Pero para sobrevivir en 2027, los minoristas necesitan entender qué buscan realmente los compradores jóvenes. Ya no es lo que siempre se creyó. The post Los com…",
       "image": null,
-      "published": "2026-12-30T23:25:24.662073+00:00",
+      "published": "2026-12-31T05:39:05.126601+00:00",
       "score": null,
       "tags": []
     },
@@ -120,7 +96,79 @@
       "category": "startup",
       "summary": "Designar correctamente a los beneficiarios de un seguro de vida es fundamental para proteger el patrimonio y evitar conflictos legales y fiscales. Conoce las diferencias entre beneficiarios y herederos. The post Atención…",
       "image": null,
-      "published": "2026-12-30T23:25:24.661538+00:00",
+      "published": "2026-12-31T05:39:05.126380+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "26066a302d2aed",
+      "title": "Esta mentalidad incómoda es el mayor “hack” de crecimiento para los emprendedores",
+      "url": "https://spanish.entrepreneur.com/emprendedores/esta-mentalidad-incomoda-es-el-mayor-hack-de-crecimiento-para-los-emprendedores",
+      "source": "Entrepreneur ES",
+      "category": "startup",
+      "summary": "En un entorno en que la inteligencia artificial promete eficiencia y los mercados exigen resultados inmediatos, el miedo al fracaso se intensifica. Pero la mentalidad que necesitas para crecer sigue siendo la misma: acep…",
+      "image": null,
+      "published": "2026-12-31T05:39:05.126166+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "dac23841fbea0b",
+      "title": "¿Vas a lanzar un podcast? Da estos cinco pasos antes de grabar el primer episodio",
+      "url": "https://spanish.entrepreneur.com/emprendedores/vas-a-lanzar-un-podcast-da-estos-cinco-pasos-antes-de-grabar-el-primer-episodio",
+      "source": "Entrepreneur ES",
+      "category": "startup",
+      "summary": "Con la estrategia adecuada, un podcast puede hacer mucho más que atraer oyentes: puede posicionarte como una autoridad en tu sector, abrirte puertas e impulsar el crecimiento de tu negocio. The post ¿Vas a lanzar un podc…",
+      "image": null,
+      "published": "2026-12-31T05:39:05.125904+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "083c5247839d24",
+      "title": "Feliz Año Nuevo 2027, 50 frases bonitas y originales para enviar por WhatsApp este 31 de diciembre y 1 de enero",
+      "url": "https://www.merca20.com/feliz-ano-nuevo-2027-50-frases-bonitas-y-originales-para-enviar-por-whatsapp-este-31-de-diciembre-y-1-de-enero/?utm_source=rss&utm_medium=rss&utm_campaign=feliz-ano-nuevo-2027-50-frases-bonitas-y-originales-para-enviar-por-whatsapp-este-31-de-diciembre-y-1-de-enero",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "Comparte estas 50 frases bonitas y originales de Feliz Año Nuevo 2027 por WhatsApp con tu familia, amigos y pareja este 31 de diciembre.",
+      "image": null,
+      "published": "2026-12-31T03:21:32+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "52f057a88204df",
+      "title": "Jose Cuervo Express: el tren turístico de Jalisco que termina una historia de casi 15 años",
+      "url": "https://www.merca20.com/jose-cuervo-express-el-tren-turistico-de-jalisco-que-termina-una-historia-de-casi-15-anos/?utm_source=rss&utm_medium=rss&utm_campaign=jose-cuervo-express-el-tren-turistico-de-jalisco-que-termina-una-historia-de-casi-15-anos",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "El tren turístico Jose Cuervo Express dejará de operar a partir de 2027, después de casi 15 años de conectar Guadalajara con el Pueblo Mágico de Tequila, Jalisco",
+      "image": "https://files.merca20.com/uploads/2026/08/tequila.jpg",
+      "published": "2026-12-31T02:13:27+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "ffa7eec8814fcd",
+      "title": "¿A qué hora cerrará Costco este jueves 31 de diciembre de 2026 y abrirá el 1 de enero de 2027?",
+      "url": "https://www.merca20.com/a-que-hora-cerrara-costco-este-jueves-31-de-diciembre-de-2026-y-abrira-el-1-de-enero-de-2027/?utm_source=rss&utm_medium=rss&utm_campaign=a-que-hora-cerrara-costco-este-jueves-31-de-diciembre-de-2026-y-abrira-el-1-de-enero-de-2027",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "Costco México tendrá horarios especiales durante el cierre de 2026 y el inicio de 2027",
+      "image": "https://files.merca20.com/uploads/2026/10/LA-ESTRATEGIA-COSTCO.jpg",
+      "published": "2026-12-31T01:46:26+00:00",
+      "score": null,
+      "tags": []
+    },
+    {
+      "id": "022d54c739c829",
+      "title": "Mientras Pastelería La Ideal inaugura sucursal en Ecatepec, Carl’s Jr. abre restaurante cerca de la CDMX",
+      "url": "https://www.merca20.com/mientras-pasteleria-la-ideal-inaugura-sucursal-en-ecatepec-carls-jr-abre-restaurante-cerca-de-la-cdmx/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-pasteleria-la-ideal-inaugura-sucursal-en-ecatepec-carls-jr-abre-restaurante-cerca-de-la-cdmx",
+      "source": "Merca 2.0",
+      "category": "startup",
+      "summary": "Ambos movimientos amplían la presencia de marcas conocidas entre los consumidores de la Zona Metropolitana del Valle de México",
+      "image": "https://files.merca20.com/uploads/2026/09/carls-jr-35-hamburguesa.jpg",
+      "published": "2026-12-30T23:56:28+00:00",
       "score": null,
       "tags": []
     },
@@ -893,18 +941,6 @@
       "tags": []
     },
     {
-      "id": "5acbe8bb1e4282",
-      "title": "Mientras los mexicanos comen doce uvas y utilizan calzones de colores para recibir Año Nuevo, en Japón los templos budistas realizan el ritual de las 108 campanadas durante la noche del 31 de diciembre",
-      "url": "https://www.merca20.com/mientras-los-mexicanos-comen-doce-uvas-y-utilizan-calzones-de-colores-para-recibir-ano-nuevo-en-japon-los-templos-budistas-realizan-el-ritual-de-las-108-campanadas-durante-la-noche-del-31-de-diciembr/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-comen-doce-uvas-y-utilizan-calzones-de-colores-para-recibir-ano-nuevo-en-japon-los-templos-budistas-realizan-el-ritual-de-las-108-campanadas-durante-la-noche-del-31-de-diciembr",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "En México, las doce uvas y los calzones de colores acompañan el Año Nuevo; en Japón, los templos budistas realizan el ritual de las 108 campanadas",
-      "image": "https://files.merca20.com/uploads/2026/12/ano-nuevo-uvas-ipm2bc3fe22518e4f818a7d10a857ed91cb.jpg",
-      "published": "2026-12-30T11:41:42+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "cb3edeb18eb40f",
       "title": "Cinco series que nadie conoce, pero que fueron un exitazo de crítica en 2026",
       "url": "https://hipertextual.com/cine-television/cinco-series-que-nadie-conoce-pero-que-fueron-un-exitazo-de-critica-en-2026/",
@@ -929,30 +965,6 @@
       "tags": []
     },
     {
-      "id": "1032e6167d3d7f",
-      "title": "Mientras los mexicanos utilizan calzones rojos para encontrar el amor, en Chequia una antigua superstición recomienda evitar las aves durante Año Nuevo para que la suerte no salga volando",
-      "url": "https://www.merca20.com/mientras-los-mexicanos-utilizan-calzones-rojos-para-encontrar-el-amor-en-chequia-una-antigua-supersticion-recomienda-evitar-las-aves-durante-ano-nuevo-para-que-la-suerte-no-salga-volando/?utm_source=rss&utm_medium=rss&utm_campaign=mientras-los-mexicanos-utilizan-calzones-rojos-para-encontrar-el-amor-en-chequia-una-antigua-supersticion-recomienda-evitar-las-aves-durante-ano-nuevo-para-que-la-suerte-no-salga-volando",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "En México, los calzones rojos simbolizan el amor en Año Nuevo; en Chequia, una superstición recomienda evitar las aves para conservar la buena suerte",
-      "image": "https://files.merca20.com/uploads/2026/12/foto-ano-nuevo-2027-ropa-interior-roja-1-ipma8443fe3a32d4cdbbda14dbae2f9a3c2.jpg",
-      "published": "2026-12-30T11:21:37+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "673b111d5c6c4b",
-      "title": "La campaña sobre pirotecnia y mascotas que lanzó una canción gratis para reproducir durante los fuegos artificiales de Año Nuevo",
-      "url": "https://www.merca20.com/pirotecnia-y-mascotas-cancion-petlove-ano-nuevo/?utm_source=rss&utm_medium=rss&utm_campaign=pirotecnia-y-mascotas-cancion-petlove-ano-nuevo",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "Petlove y Unboring Company diseñaron una pista gratuita de ritmo lento para reproducir cuando empiezan los fuegos artificiales de Año Nuevo.",
-      "image": "https://files.merca20.com/uploads/2026/12/articulo-marketing-hacks-enero-2027-ipm2db777fb57b64d12b12b7d5f7ebb4819.jpg",
-      "published": "2026-12-30T11:13:22+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
       "id": "be4159a6b34e53",
       "title": "Blackview PlayPop 8 análisis completo de esta nueva consola",
       "url": "https://www.muycomputer.com/2026/12/30/blackview-playpop-8-analisis-completo-de-esta-nueva-consola/",
@@ -973,18 +985,6 @@
       "summary": "Alexandr Wang, director de IA de Meta, dijo el pasado verano ante un grupo de fundadores de startups que la inteligencia artificial acabará siendo mejor que las personas creando empresas, en un tono pasado de rosca: “Som…",
       "image": "https://i.blogs.es/ff1be6/wang/1024_2000.png",
       "published": "2026-12-30T11:07:25+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "40f7f96988a051",
-      "title": "La inflación no frena los viajes, pero cambia las vacaciones: turistas buscan ofertas y evitan la temporada alta",
-      "url": "https://www.merca20.com/la-inflacion-no-frena-los-viajes-pero-cambia-las-vacaciones-turistas-buscan-ofertas-y-evitan-la-temporada-alta/?utm_source=rss&utm_medium=rss&utm_campaign=la-inflacion-no-frena-los-viajes-pero-cambia-las-vacaciones-turistas-buscan-ofertas-y-evitan-la-temporada-alta",
-      "source": "Merca 2.0",
-      "category": "startup",
-      "summary": "Detrás de ese crecimiento aparecen turistas más cuidadosos con su presupuesto, revela informe de Statista",
-      "image": "https://files.merca20.com/uploads/2026/07/marketing-turismo-playa.jpg",
-      "published": "2026-12-30T11:05:25+00:00",
       "score": null,
       "tags": []
     },
@@ -1525,54 +1525,6 @@
       "summary": "Emilio Miñán habla de la dificultad para conseguir personal especializado para realizar el transporte de vehículos averiados. Es el dueño del taller ARG en Albacete. Miñán dice que ya están teniendo problemas para encont…",
       "image": "https://i.blogs.es/3fc717/emilio-minan-mecanico/1024_2000.jpeg",
       "published": "2026-12-29T08:00:49+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "8a1d4af198d2cb",
-      "title": "Así ve el universo el sucesor de Hubble: las primeras fotos del telescopio Roman",
-      "url": "https://www.fayerwayer.com/espacio/2026/12/29/asi-ve-el-universo-el-sucesor-de-hubble-las-primeras-fotos-del-telescopio-roman/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "La NASA mostró las primeras siete imágenes del telescopio Roman: nebulosa de Carina, Orión, Fornax A y más. Qué hace distinto a este telescopio.",
-      "image": "https://www.fayerwayer.com/resizer/v2/APZMUAQSSZHBXK3F4OLAXOEEQ4.jpeg?auth=5bbfc8a187ba5bcc132e51010d76da26a2f00b2221994f8e03d5903c45bc7fd3&smart=true&width=1200&height=675",
-      "published": "2026-12-29T02:45:21+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "3d4cbadcb81a64",
-      "title": "GTA 6 en PC: Rockstar sigue sin anunciar versión y esto es lo que se sabe",
-      "url": "https://www.fayerwayer.com/entretenimiento/2026/12/29/gta-6-en-pc-rockstar-sigue-sin-anunciar-version-y-esto-es-lo-que-se-sabe/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "GTA 6 salió solo en PS5 y Xbox Series X|S y Rockstar no ha anunciado versión para PC. Qué es oficial, qué es rumor y qué dicen los precedentes.",
-      "image": "https://www.fayerwayer.com/resizer/v2/3PDEQ6QU4RFWXPLVFNWG3VNNSQ.jpeg?auth=3e546f546d362e68fb867be9996300474b032886828ed36d99fdcaca705696a0&smart=true&width=1200&height=675",
-      "published": "2026-12-29T02:00:12+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "9dfabaf416b06a",
-      "title": "Sneakers de enero de 2027: Las fechas de lanzamiento que debes anotar",
-      "url": "https://www.fayerwayer.com/sneakers/2026/12/29/sneakers-de-enero-de-2027-las-fechas-de-lanzamiento-que-debes-anotar/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "Jordan 12 “Obsidian”, Jordan 4 “Musik” y Kobe 5 “Eagles” encabezan un mes con varios Jordan.",
-      "image": "https://www.fayerwayer.com/resizer/v2/DWL6PF3UJJDXBF4UV7XVFECF3Y.jpg?auth=12da6ef3d72eb541adc568d1770b4e37d704db6f93696807ff7a44aa1438b136&smart=true&width=1200&height=675",
-      "published": "2026-12-29T01:47:06+00:00",
-      "score": null,
-      "tags": []
-    },
-    {
-      "id": "edbff065dfecf2",
-      "title": "MiKontrol: La plataforma que busca reducir la brecha digital de las pymes",
-      "url": "https://www.fayerwayer.com/internet/2026/12/29/mikontrol-la-plataforma-que-busca-reducir-la-brecha-digital-de-las-pymes/",
-      "source": "FayerWayer",
-      "category": "tech-ia",
-      "summary": "Turnos, tareas, inventario y documentos en un solo lugar, desde el celular o el computador.",
-      "image": "https://www.fayerwayer.com/resizer/v2/J5WFLKYUFJHEXA22S35PXAEDUA.jpg?auth=1aab3ed41df45617e1bbaf59960e40af1141e45edf8e5272a90a497d0ae9aca5&smart=true&width=1200&height=675",
-      "published": "2026-12-29T01:25:55+00:00",
       "score": null,
       "tags": []
     },
